@@ -1,0 +1,3 @@
+# Скопируйте в local.properties и укажите путь к Android SDK на своей машине.
+# Этот файл не попадает в репозиторий.
+sdk.dir=/path/to/Android/Sdk
